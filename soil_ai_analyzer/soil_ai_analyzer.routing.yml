@@ -1,0 +1,15 @@
+soil_ai_analyzer.form:
+  path: '/soil-analysis'
+  defaults:
+    _form: '\Drupal\soil_ai_analyzer\Form\SoilAnalysisForm'
+    _title: 'Soil Analysis'
+  requirements:
+    _permission: 'access content'
+
+
+soil_ai_analyzer.crop_report:
+  path: '/soil-ai/crop-report'
+  defaults:
+    _controller: '\Drupal\soil_ai_analyzer\Controller\CropReportController::report'
+  requirements:
+    _permission: 'access content'

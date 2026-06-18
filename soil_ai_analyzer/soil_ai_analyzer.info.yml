@@ -1,0 +1,5 @@
+name: Soil AI Analyzer
+type: module
+description: Analyze soil images using Gemini AI.
+core_version_requirement: ^10
+package: Custom

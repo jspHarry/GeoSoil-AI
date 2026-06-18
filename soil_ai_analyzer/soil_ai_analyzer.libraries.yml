@@ -1,0 +1,11 @@
+soil_ui:
+  css:
+    theme:
+      css/soil-ui.css: {}
+
+  js:
+    js/location.js: {}
+
+  dependencies:
+    - core/drupal
+    - core/jquery
